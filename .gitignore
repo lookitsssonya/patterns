@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+scores.txt
+*.log
+.idea/
+.vscode/
+.DS_Store
